@@ -1,1 +1,1 @@
-I propose that this page exist, documenting the use case, and solutions that aren't tied or easily expressed in code, or are tied to using specific salt components(external pillars, engines, the like).
+.
